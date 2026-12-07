@@ -202,12 +202,6 @@
     "categoryName": "德沃科学-人事类",
     "flows": [
       {
-        "name": "员工离职申请流程",
-        "workflowId": "1216676583316643857",
-        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1216676583316643857",
-        "icon": "fa-file-text-o"
-      },
-      {
         "name": "新人任务",
         "workflowId": "1267046628406476800",
         "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1267046628406476800",
@@ -2641,7 +2635,7 @@
     ]
   },
   {
-    "categoryName": "财务类-汇智",
+    "categoryName": "财务类-汇智数智股份",
     "flows": [
       {
         "name": "费用报销流程",
@@ -2681,6 +2675,23 @@
         "name": "补料流程",
         "workflowId": "1337284702424981505",
         "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1337284702424981505",
+        "icon": "fa-file-text-o"
+      }
+    ]
+  },
+  {
+    "categoryName": "财务类-汇智投资合伙",
+    "flows": [
+      {
+        "name": "付款申请单",
+        "workflowId": "1346116997871386626",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1346116997871386626",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "费用报销流程",
+        "workflowId": "1346117684923547648",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1346117684923547648",
         "icon": "fa-file-text-o"
       }
     ]
