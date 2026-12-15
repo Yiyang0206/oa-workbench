@@ -2697,6 +2697,72 @@
     ]
   },
   {
+    "categoryName": "国芯投资-财务类",
+    "flows": [
+      {
+        "name": "付款申请单",
+        "workflowId": "1349051834873757697",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349051834873757697",
+        "icon": "fa-file-text-o"
+      }
+    ]
+  },
+  {
+    "categoryName": "国芯二号投资-财务类",
+    "flows": [
+      {
+        "name": "付款申请单",
+        "workflowId": "1349051946492575745",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349051946492575745",
+        "icon": "fa-file-text-o"
+      }
+    ]
+  },
+  {
+    "categoryName": "国芯三号投资-财务类",
+    "flows": [
+      {
+        "name": "付款申请单",
+        "workflowId": "1349052041099296778",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349052041099296778",
+        "icon": "fa-file-text-o"
+      }
+    ]
+  },
+  {
+    "categoryName": "皓晨先进投资-财务类",
+    "flows": [
+      {
+        "name": "付款申请单",
+        "workflowId": "1349052186977189888",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349052186977189888",
+        "icon": "fa-file-text-o"
+      }
+    ]
+  },
+  {
+    "categoryName": "文件受控",
+    "flows": [
+      {
+        "name": "文件受控审批流程",
+        "workflowId": "1349112995283550265",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349112995283550265",
+        "icon": "fa-file-text-o"
+      }
+    ]
+  },
+  {
+    "categoryName": "系统",
+    "flows": [
+      {
+        "name": "OA系统流程需求申请",
+        "workflowId": "1349148097950597122",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349148097950597122",
+        "icon": "fa-file-text-o"
+      }
+    ]
+  },
+  {
     "categoryName": "其它",
     "flows": [
       {
