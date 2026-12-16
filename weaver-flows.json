@@ -2763,6 +2763,118 @@
     ]
   },
   {
+    "categoryName": "质量",
+    "flows": [
+      {
+        "name": "客退不良品作业流程",
+        "workflowId": "1349426527887769600",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349426527887769600",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "不良维修",
+        "workflowId": "1349426789830443009",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349426789830443009",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "不良报废",
+        "workflowId": "1349426901491204097",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349426901491204097",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "产品出库检验（非标准）",
+        "workflowId": "1349427021683179521",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349427021683179521",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "不良索赔",
+        "workflowId": "1349427150691581952",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349427150691581952",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "产品出库检验（标准）",
+        "workflowId": "1349427382376546305",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349427382376546305",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "来料检验流程 ",
+        "workflowId": "1349427511418503169",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349427511418503169",
+        "icon": "fa-file-text-o"
+      }
+    ]
+  },
+  {
+    "categoryName": "研发",
+    "flows": [
+      {
+        "name": "研发设计评审流程",
+        "workflowId": "1349428082464604163",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349428082464604163",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "BOM评审流程",
+        "workflowId": "1349428215726030861",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349428215726030861",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "样品承认申请",
+        "workflowId": "1349428314577387522",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349428314577387522",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "ECR工程变更申请单",
+        "workflowId": "1349428542042882049",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349428542042882049",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "ECN工程变更通知单",
+        "workflowId": "1349428640801964033",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349428640801964033",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "研发自制流程（备货、客户订单）",
+        "workflowId": "1349428756891910145",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349428756891910145",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "研发其他自制流程",
+        "workflowId": "1349428885657042945",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349428885657042945",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "物料信息更新",
+        "workflowId": "1349429006000013312",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349429006000013312",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "物料编码创建流程",
+        "workflowId": "1349429096202715143",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349429096202715143",
+        "icon": "fa-file-text-o"
+      },
+      {
+        "name": "临时物料编码创建",
+        "workflowId": "1349429233675223041",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349429233675223041",
+        "icon": "fa-file-text-o"
+      }
+    ]
+  },
+  {
     "categoryName": "其它",
     "flows": [
       {
