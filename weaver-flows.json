@@ -2631,6 +2631,12 @@
         "workflowId": "1314234798354202624",
         "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1314234798354202624",
         "icon": "fa-file-text-o"
+      },
+      {
+        "name": "放用流程",
+        "workflowId": "1349889400783060996",
+        "url": "https://oa.guoxinweiye.com/sp/workflow/flowpage/create/1349889400783060996",
+        "icon": "fa-file-text-o"
       }
     ]
   },
